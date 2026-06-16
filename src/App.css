@@ -1,0 +1,27 @@
+/* 4. เปลี่ยนสีพื้นหลังเว็บตามโจทย์ดั้งเดิม */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fdf6e3; /* สีโทนอุ่นสไตล์ร้านอาหาร */
+}
+
+/* 5. ปรับเปลี่ยนรูปแบบการ์ดให้น่าสนใจเพิ่มเติมด้วยการใส่แอนิเมชันซูม */
+.card {
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px); /* การ์ดลอยขึ้นเมื่อชี้เมาส์ */
+  box-shadow: 0 10px 20px rgba(211, 84, 0, 0.15) !important; /* เปลี่ยนเงาเป็นสีส้มอ่อน */
+}
+
+/* แต่งสีปุ่มสั่งเลยของ Bootstrap เพิ่มเติมให้ส้มโดนใจ */
+.btn-warning {
+  background-color: #d35400 !important;
+  border-color: #d35400 !important;
+}
+
+.btn-warning:hover {
+  background-color: #e67e22 !important;
+  border-color: #e67e22 !important;
+}
